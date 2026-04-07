@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Produk | Daily Sports</title>
+  <meta name="description" content="Detail produk Daily Sports.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#d9ff57",
+            accent: "#ff7a30",
+            midnight: "#08111f",
+            panel: "#0d1729",
+            mist: "#dce7f5"
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="product-detail" class="bg-midnight text-white antialiased">
+  <div data-site-header></div>
+
+  <main class="mx-auto max-w-7xl px-6 pb-16 pt-10 lg:px-8">
+    <a href="products.html" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-300 transition hover:text-primary">
+      <span>&larr;</span>
+      Kembali ke daftar produk
+    </a>
+
+    <section id="product-detail" class="mt-6"></section>
+
+    <section class="mt-12">
+      <div class="mb-6">
+        <p class="section-kicker">Produk Terkait</p>
+        <h2 class="section-title">Pilihan lain yang mungkin cocok</h2>
+      </div>
+      <div id="related-products" class="grid gap-6 md:grid-cols-2 xl:grid-cols-4"></div>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="lib/supabase.js" defer></script>
+  <script src="assets/js/ui.js" defer></script>
+  <script src="assets/js/auth.js" defer></script>
+  <script src="assets/js/products.js" defer></script>
+  <script src="assets/js/admin.js" defer></script>
+</body>
+</html>
